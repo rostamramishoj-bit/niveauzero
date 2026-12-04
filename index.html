@@ -596,7 +596,9 @@ footer details[open] summary{margin-bottom:8px}
   var last = null;
   function calc(){
     var type = document.querySelector('input[name=etype]:checked').value;
-    var s = +$('surf').value, h = +$('hours').value, urg = $('urgent').checked, p;
+    var s = +$('surf').value, h = +$('hours').value, p;
+    $('urgent').closest('label').hidden = type === 'bur'; if (type === 'bur') $('urgent').checked = false;
+    var urg = type !== 'bur' && $('urgent').checked;
     $('surfOut').textContent = s + ' m²'; $('hoursOut').textContent = h + ' h';
     $('surfBlock').hidden = type === 'bur'; $('hoursBlock').hidden = type !== 'bur';
     if (type === 'bur') p = h*40;
