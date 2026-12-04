@@ -191,6 +191,31 @@ form .btn{grid-column:1/-1;justify-self:start}
 @media (max-width:900px){.contact{grid-template-columns:1fr;gap:40px}}
 @media (max-width:560px){form{grid-template-columns:1fr}}
 
+/* Relevés */
+.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:28px 32px;border-top:1px solid var(--ink);padding-top:32px}
+.gal figure{margin:0;min-width:0}
+.gal figure.wide{grid-column:1/-1}
+.gal a{display:block;background:var(--hero);aspect-ratio:4/3;overflow:hidden}
+.gal figure.wide a{aspect-ratio:auto}
+.gal img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .5s ease}
+.gal a:hover img{transform:scale(1.025)}
+.gal figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding-top:12px;border-bottom:1px solid var(--line);padding-bottom:12px}
+.gal figcaption b{font-weight:400;font-size:1.05rem}
+.gal figcaption span{font-family:var(--mono);font-size:.82rem;color:var(--grey)}
+.gal-note{margin-top:28px;font-size:.9rem;color:var(--grey)}
+.gal-note a{color:var(--ink)}
+@media (max-width:760px){.gal{grid-template-columns:1fr}}
+/* À propos */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:64px;border-top:1px solid var(--ink);padding-top:32px}
+.about>*{min-width:0}
+.about .lead{font-size:clamp(1.3rem,2vw,1.6rem);line-height:1.35;font-variation-settings:"wdth" 100}
+.about .lead span{color:var(--grey)}
+.facts{list-style:none;margin:0;padding:0}
+.facts li{display:grid;grid-template-columns:9em 1fr;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.facts li:first-child{padding-top:0}
+.facts .k{font-family:var(--mono);font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;color:var(--grey);padding-top:3px}
+@media (max-width:900px){.about{grid-template-columns:1fr;gap:32px}}
+@media (max-width:520px){.facts li{grid-template-columns:1fr;gap:4px}}
 /* Pied */
 footer{background:var(--hero);color:var(--hero-dim);font-size:.88rem}
 footer .wrap{display:grid;grid-template-columns:5fr 7fr;gap:64px;padding-block:48px 56px}
@@ -226,8 +251,9 @@ footer details[open] summary{margin-bottom:8px}
     <a href="#top" aria-label="Niveau Zéro, accueil"><svg class="wm" viewBox="0 0 236 34" aria-hidden="true"><use href="#wm"/></svg></a>
     <nav>
       <a href="#prestations">Prestations</a>
+      <a href="#releves">Relevés</a>
       <a href="#estimation">Estimation</a>
-      <a href="#methode">Méthode</a>
+      <a href="#apropos">À propos</a>
       <a class="cta" href="#contact">Contact</a>
     </nav>
   </div>
@@ -422,6 +448,24 @@ footer details[open] summary{margin-bottom:8px}
     </div>
   </section>
 
+  <section id="releves">
+    <div class="wrap">
+      <div class="sh"><h2>Relevés</h2><p>Quelques plans réalisés : mesurés sur place, puis dessinés au centimètre sur AutoCAD. Livrés en DWG et PDF, avec le tableau des surfaces.</p></div>
+      <div class="gal">
+        <figure><a href="a127.webp" target="_blank" rel="noopener"><img src="a127.webp" alt="Plan de relevé : appartement, 127 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>127 m²</span></figcaption></figure>
+        <figure><a href="a177.webp" target="_blank" rel="noopener"><img src="a177.webp" alt="Plan de relevé : appartement, 177,5 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>177,5 m²</span></figcaption></figure>
+        <figure class="wide"><a href="a177c.webp" target="_blank" rel="noopener"><img src="a177c.webp" alt="Plan de relevé : coupe du même appartement, 17,45 m" loading="lazy" decoding="async"></a><figcaption><b>Coupe du même appartement</b><span>17,45 m</span></figcaption></figure>
+        <figure><a href="a135.webp" target="_blank" rel="noopener"><img src="a135.webp" alt="Plan de relevé : appartement, 135 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>135 m²</span></figcaption></figure>
+        <figure><a href="a61.webp" target="_blank" rel="noopener"><img src="a61.webp" alt="Plan de relevé : appartement, 61,5 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>61,5 m²</span></figcaption></figure>
+        <figure><a href="dupA.webp" target="_blank" rel="noopener"><img src="dupA.webp" alt="Plan de relevé : duplex · niveau inférieur, 2 niveaux" loading="lazy" decoding="async"></a><figcaption><b>Duplex · niveau inférieur</b><span>2 niveaux</span></figcaption></figure>
+        <figure><a href="dupB.webp" target="_blank" rel="noopener"><img src="dupB.webp" alt="Plan de relevé : duplex · niveau supérieur, 2 niveaux" loading="lazy" decoding="async"></a><figcaption><b>Duplex · niveau supérieur</b><span>2 niveaux</span></figcaption></figure>
+        <figure><a href="cab.webp" target="_blank" rel="noopener"><img src="cab.webp" alt="Plan de relevé : cabinet médical, 96 m²" loading="lazy" decoding="async"></a><figcaption><b>Cabinet médical</b><span>96 m²</span></figcaption></figure>
+        <figure><a href="imm.webp" target="_blank" rel="noopener"><img src="imm.webp" alt="Plan de relevé : immeuble · structure porteuse, par étage" loading="lazy" decoding="async"></a><figcaption><b>Immeuble · structure porteuse</b><span>par étage</span></figcaption></figure>
+      </div>
+      <p class="gal-note">Plans publiés sans adresse ni nom de client. D'autres exemples sur <a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener">Instagram</a>.</p>
+    </div>
+  </section>
+
   <section id="estimation">
     <div class="wrap">
       <div class="sh"><h2>Estimation</h2><p>Un ordre de prix en quelques secondes. Le devis définitif est fixe.</p></div>
@@ -473,6 +517,21 @@ footer details[open] summary{margin-bottom:8px}
     </div>
   </section>
 
+  <section id="apropos">
+    <div class="wrap">
+      <div class="sh"><h2>À propos</h2></div>
+      <div class="about">
+        <p class="lead">Derrière Niveau Zéro, Rostam Shojaei. <span>Étudiant en architecture, déjà passé par la pratique en bureau.</span></p>
+        <ul class="facts">
+          <li><span class="k">Formation</span><span>Études d'architecture en cours. Maturité fédérale.</span></li>
+          <li><span class="k">Expérience</span><span>Stagiaire dessinateur en bureau d'architecture : relevés d'appartements et d'immeubles, plans d'état existant, variantes d'aménagement, suivi de chantier et coordination sur site.</span></li>
+          <li><span class="k">Outils</span><span>AutoCAD, mesure laser, croquis sur place.</span></li>
+          <li><span class="k">Engagement</span><span>Un seul interlocuteur, du premier appel à la livraison des fichiers.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <section id="contact">
     <div class="wrap contact">
       <aside>
@@ -480,6 +539,7 @@ footer details[open] summary{margin-bottom:8px}
         <p>Décrivez votre projet. Réponse sous 48 heures.</p>
         <div class="mail"><code id="mail">info@niveauzero.ch</code><button class="copy" type="button" data-copy="mail">Copier</button></div>
         <div class="mail tel"><a href="tel:+41798186869"><code>+41 79 818 68 69</code></a></div>
+        <div class="mail tel"><a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener"><code>Instagram · @niveauzero.ch</code></a></div>
       </aside>
       <form id="quote" name="devis" method="POST" action="https://api.web3forms.com/submit" novalidate>
         <input type="hidden" name="access_key" value="fba1afa5-f148-431d-bcdf-16c983c976f1"><input type="hidden" name="subject" value="Nouvelle demande de devis · Niveau Zéro"><input type="hidden" name="from_name" value="Site Niveau Zéro"><input type="checkbox" name="botcheck" hidden style="display:none"><input type="hidden" name="estimation" id="estField">
@@ -507,6 +567,7 @@ footer details[open] summary{margin-bottom:8px}
     <div>
       <p>Niveau Zéro · Fribourg et Vaud · © <span id="y">2026</span></p>
       <p>Niveau Zéro ne signe pas de demandes de permis de construire.</p>
+      <p><a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener" style="color:var(--hero-fg)">Instagram · @niveauzero.ch</a></p>
       <details>
         <summary>Mentions légales</summary>
         <p>Niveau Zéro, entreprise individuelle de Rostam Shojaei, Chemin de Beau-Rivage 14, 1006 Lausanne, Suisse. info@niveauzero.ch.</p>
