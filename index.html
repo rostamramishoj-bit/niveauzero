@@ -210,6 +210,16 @@ form .btn{grid-column:1/-1;justify-self:start}
 .gal-note{margin-top:28px;font-size:.9rem;color:var(--grey)}
 .gal-note a{color:var(--ink)}
 @media (max-width:760px){.gal{grid-template-columns:1fr}}
+.sample{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;margin-top:56px;border-top:1px solid var(--ink);padding-top:32px}
+.sample>*{min-width:0}
+.sample h3{font-size:1.7rem;font-variation-settings:"wdth" 100}
+.sample-lede{margin-top:14px;color:var(--grey);max-width:28em}
+.sample .btn{margin-top:28px}
+.sample-note{margin-top:14px;font-size:.9rem;color:var(--grey)}
+.sample-img{display:block;background:#fff;border:1px solid var(--line);overflow:hidden}
+.sample-img img{display:block;width:100%;height:auto;transition:transform .5s ease}
+.sample-img:hover img{transform:scale(1.02)}
+@media (max-width:900px){.sample{grid-template-columns:1fr;gap:28px;margin-top:40px}}
 /* À propos */
 .about{display:grid;grid-template-columns:5fr 7fr;gap:64px;border-top:1px solid var(--ink);padding-top:32px}
 .about>*{min-width:0}
@@ -474,6 +484,15 @@ footer details[open] summary{margin-bottom:8px}
         <figure><a href="imm.webp" target="_blank" rel="noopener"><img src="imm.webp" alt="Plan de relevé : immeuble · structure porteuse, par étage" loading="lazy" decoding="async"></a><figcaption><b>Immeuble · structure porteuse</b><span>par étage</span></figcaption></figure>
       </div>
       <p class="gal-note">Plans publiés sans adresse ni nom de client. D'autres exemples sur <a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener">Instagram</a>.</p>
+      <div class="sample" id="exemple">
+        <div>
+          <h3>Ce que vous recevez</h3>
+          <p class="sample-lede">Un plan coté au 1:50, les surfaces par pièce et les ouvertures, en DWG et PDF. Voici un exemple complet au format A3.</p>
+          <a class="btn" href="exemple-plan-de-releve.pdf" target="_blank" rel="noopener">Voir l'exemple (PDF)</a>
+          <p class="sample-note">Logement fictif, dessiné pour l'exemple.</p>
+        </div>
+        <a class="sample-img" href="exemple-plan-de-releve.pdf" target="_blank" rel="noopener"><img src="exemple-plan.webp" alt="Exemple de plan de relevé au format A3 : appartement de 4½ pièces, coté, avec le tableau des surfaces" width="960" height="679" loading="lazy" decoding="async"></a>
+      </div>
     </div>
   </section>
 
