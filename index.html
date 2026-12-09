@@ -3,15 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Niveau Zéro : plans de relevé d'appartements et de locaux, dessin AutoCAD en sous-traitance à Lausanne, Fribourg et dans les cantons de Vaud et de Fribourg. Devis fixe sous 48 heures.">
-<meta property="og:title" content="Niveau Zéro · Relevés et plans DAO">
-<meta property="og:description" content="Plans de relevé et dessin AutoCAD dans les cantons de Fribourg et de Vaud.">
+<meta name="description" content="Niveau Zéro : plans de relevé d'appartements et de locaux, dessin AutoCAD en sous-traitance et modélisation 3D à Lausanne, Fribourg et dans les cantons de Vaud et de Fribourg. Devis fixe sous 48 heures.">
+<meta property="og:title" content="Niveau Zéro · Relevés, plans DAO et 3D">
+<meta property="og:description" content="Plans de relevé, dessin AutoCAD et modélisation 3D dans les cantons de Fribourg et de Vaud.">
 <meta property="og:image" content="https://niveauzero.ch/partage.png">
 <meta property="og:url" content="https://niveauzero.ch/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CH">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E100F'/%3E%3Crect x='13' y='13' width='6' height='6' fill='%23E9ECE8'/%3E%3C/svg%3E">
 <title>Niveau Zéro · Plans de relevé et dessin AutoCAD · Fribourg et Vaud</title>
 <link rel="canonical" href="https://niveauzero.ch/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Niveau Zéro", "alternateName": "Niveau Zero", "description": "Plans de relevé d'état existant et dessin AutoCAD (DAO) dans les cantons de Fribourg et de Vaud.", "url": "https://niveauzero.ch/", "email": "info@niveauzero.ch", "telephone": "+41 79 818 68 69", "image": "https://niveauzero.ch/partage.png", "founder": {"@type": "Person", "name": "Rostam Shojaei"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Canton de Fribourg"}, {"@type": "AdministrativeArea", "name": "Canton de Vaud"}, {"@type": "City", "name": "Lausanne"}, {"@type": "City", "name": "Fribourg"}], "knowsAbout": ["Plan de relevé", "Relevé d'état existant", "Dessin AutoCAD", "DAO", "Plans d'appartement"], "sameAs": ["https://www.instagram.com/niveauzero.ch/"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Niveau Zéro", "alternateName": "Niveau Zero", "description": "Plans de relevé d'état existant, dessin AutoCAD (DAO) et modélisation 3D dans les cantons de Fribourg et de Vaud.", "url": "https://niveauzero.ch/", "email": "info@niveauzero.ch", "telephone": "+41 79 818 68 69", "image": "https://niveauzero.ch/partage.png", "founder": {"@type": "Person", "name": "Rostam Shojaei"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Canton de Fribourg"}, {"@type": "AdministrativeArea", "name": "Canton de Vaud"}, {"@type": "City", "name": "Lausanne"}, {"@type": "City", "name": "Fribourg"}], "knowsAbout": ["Plan de relevé", "Relevé d'état existant", "Dessin AutoCAD", "DAO", "Plans d'appartement", "Modélisation 3D", "Rendus 3D"], "sameAs": ["https://www.instagram.com/niveauzero.ch/"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..600&family=IBM+Plex+Mono:wght@400;500&family=Architects+Daughter&display=swap">
@@ -115,13 +118,13 @@ section:first-of-type{border-top:0}
 @media (max-width:900px){section{padding-block:72px}.sh{grid-template-columns:1fr;gap:16px;margin-bottom:40px}}
 
 /* Prestations */
-.offer{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink)}
-.offer article{padding:32px 40px 8px 0;display:flex;flex-direction:column;gap:12px;min-width:0}
-.offer article+article{padding-left:40px;border-left:1px solid var(--line)}
+.offer{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.offer article{padding:32px 32px 8px 0;display:flex;flex-direction:column;gap:12px;min-width:0}
+.offer article+article{padding-left:32px;border-left:1px solid var(--line)}
 .offer h3{font-size:1.7rem;font-variation-settings:"wdth" 100}
 .offer p{color:var(--grey);max-width:28em}
-.offer .price{margin-top:12px;font-family:var(--mono);font-size:.9rem;color:var(--ink)}
-@media (max-width:760px){.offer{grid-template-columns:1fr}.offer article,.offer article+article{padding:28px 0;border-left:0}.offer article+article{border-top:1px solid var(--line)}}
+.offer .price{margin-top:auto;padding-top:12px;font-family:var(--mono);font-size:.9rem;color:var(--ink)}
+@media (max-width:900px){.offer{grid-template-columns:1fr}.offer article,.offer article+article{padding:28px 0;border-left:0}.offer article+article{border-top:1px solid var(--line)}}
 
 /* Estimation */
 .est{display:grid;grid-template-columns:7fr 5fr;border:1px solid var(--ink)}
@@ -254,6 +257,7 @@ footer details[open] summary{margin-bottom:8px}
     <nav>
       <a href="#prestations">Prestations</a>
       <a href="#releves">Relevés</a>
+      <a href="#modelisation">3D</a>
       <a href="#estimation">Estimation</a>
       <a href="#apropos">À propos</a>
       <a class="cta" href="#contact">Contact</a>
@@ -267,7 +271,7 @@ footer details[open] summary{margin-bottom:8px}
       <div class="hero-grid">
         <div>
           <h1>Mesuré sur place. <span>Dessiné au centimètre.</span></h1>
-          <p class="lede">Plans de relevé et dessin AutoCAD dans les cantons de Fribourg et de Vaud.</p>
+          <p class="lede">Plans de relevé, dessin AutoCAD et modélisation 3D dans les cantons de Fribourg et de Vaud.</p>
           <div class="actions">
             <a class="btn" href="#estimation">Estimer mon projet</a>
             <a class="btn ghost" href="#contact">Nous contacter</a>
@@ -446,6 +450,11 @@ footer details[open] summary{margin-bottom:8px}
           <p>Dessin AutoCAD pour les bureaux d'architecture, dans vos gabarits et sous votre direction.</p>
           <span class="price">CHF 40 / heure</span>
         </article>
+        <article>
+          <h3>Modélisation 3D</h3>
+          <p>Votre projet en volume à partir des plans&nbsp;: axonométries, coupes perspectives et vues intérieures.</p>
+          <span class="price">CHF 40 / heure</span>
+        </article>
       </div>
     </div>
   </section>
@@ -465,6 +474,18 @@ footer details[open] summary{margin-bottom:8px}
         <figure><a href="imm.webp" target="_blank" rel="noopener"><img src="imm.webp" alt="Plan de relevé : immeuble · structure porteuse, par étage" loading="lazy" decoding="async"></a><figcaption><b>Immeuble · structure porteuse</b><span>par étage</span></figcaption></figure>
       </div>
       <p class="gal-note">Plans publiés sans adresse ni nom de client. D'autres exemples sur <a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener">Instagram</a>.</p>
+    </div>
+  </section>
+
+  <section id="modelisation">
+    <div class="wrap">
+      <div class="sh"><h2>Modélisation 3D</h2><p>Un projet d'aménagement modélisé à partir des plans&nbsp;: un sauna et son vestiaire. Le volume, une coupe perspective et une vue intérieure.</p></div>
+      <div class="gal">
+        <figure class="wide"><a href="3d-volume.webp" target="_blank" rel="noopener"><img src="3d-volume.webp" alt="Modélisation 3D : du plan au volume, un sauna et son vestiaire" width="1440" height="576" loading="lazy" decoding="async"></a><figcaption><b>Du plan au volume</b><span>sauna et vestiaire</span></figcaption></figure>
+        <figure><a href="3d-coupe.webp" target="_blank" rel="noopener"><img src="3d-coupe.webp" alt="Modélisation 3D : coupe perspective du sauna" width="800" height="600" loading="lazy" decoding="async"></a><figcaption><b>Coupe perspective</b><span>sauna</span></figcaption></figure>
+        <figure><a href="3d-interieur.webp" target="_blank" rel="noopener"><img src="3d-interieur.webp" alt="Modélisation 3D : vue intérieure du sauna, le poêle et la fenêtre" width="800" height="600" loading="lazy" decoding="async"></a><figcaption><b>Vue intérieure</b><span>poêle et fenêtre</span></figcaption></figure>
+      </div>
+      <p class="gal-note">Projet publié sans adresse ni nom de client. D'autres vues sur <a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener">Instagram</a>.</p>
     </div>
   </section>
 
@@ -528,7 +549,7 @@ footer details[open] summary{margin-bottom:8px}
           <li><span class="k">Formation</span><span>Maturité fédérale. Études d'architecture en cours à la HEIA-FR.</span></li>
           <li><span class="k">Expérience</span><span>Plusieurs stages de dessinateur dans des bureaux d'architecture, et dans un bureau d'urbanisme : relevés d'appartements et d'immeubles, plans d'état existant, variantes d'aménagement, suivi de chantier et coordination sur site.</span></li>
           <li><span class="k">Langues</span><span>Français (langue maternelle), allemand et anglais (B2).</span></li>
-          <li><span class="k">Outils</span><span>AutoCAD, suite Adobe (Photoshop, Illustrator, InDesign), suite Microsoft (Word, Excel, PowerPoint), mesure laser, croquis sur place.</span></li>
+          <li><span class="k">Outils</span><span>AutoCAD, SketchUp, suite Adobe (Photoshop, Illustrator, InDesign), suite Microsoft (Word, Excel, PowerPoint), mesure laser, croquis sur place.</span></li>
           <li><span class="k">Engagement</span><span>Un seul interlocuteur, du premier appel à la livraison des fichiers.</span></li>
         </ul>
       </div>
@@ -549,7 +570,7 @@ footer details[open] summary{margin-bottom:8px}
         <div class="f" id="f-name"><label for="name">Nom</label><input id="name" name="nom" autocomplete="name"></div>
         <div class="f" id="f-email"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email"></div>
         <div class="f"><label for="type">Prestation</label>
-          <select id="type" name="prestation"><option>Relevé d'appartement</option><option>Relevé de maison</option><option>Relevé de local</option><option>Sous-traitance pour un bureau</option></select>
+          <select id="type" name="prestation"><option>Relevé d'appartement</option><option>Relevé de maison</option><option>Relevé de local</option><option>Sous-traitance pour un bureau</option><option>Modélisation 3D</option></select>
         </div>
         <div class="f"><label for="place">Commune</label><input id="place" name="commune"></div>
         <div class="attached" id="attached" hidden><span id="attachedTxt"></span><button type="button" id="detach">Retirer</button></div>
