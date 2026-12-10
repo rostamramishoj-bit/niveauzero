@@ -60,7 +60,7 @@ header{position:sticky;top:env(safe-area-inset-top, 0px);z-index:15;background:v
 .bar nav a:hover{color:var(--hero-fg)}
 .bar nav a.cta{color:var(--hero);background:var(--hero-fg);padding:9px 18px}
 .bar nav a.cta:hover{background:transparent;color:var(--hero-fg);outline:1px solid var(--hero-fg)}
-@media (max-width:640px){.bar nav a:not(.cta){display:none}}
+@media (max-width:860px){.bar nav a:not(.cta){display:none}}
 
 /* Tête */
 .hero{background:var(--hero);color:var(--hero-fg);--svg-dim:var(--hero-dim);overflow:hidden}
@@ -210,6 +210,30 @@ form .btn{grid-column:1/-1;justify-self:start}
 .gal-note{margin-top:28px;font-size:.9rem;color:var(--grey)}
 .gal-note a{color:var(--ink)}
 @media (max-width:760px){.gal{grid-template-columns:1fr}}
+.svc{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start;border-top:1px solid var(--ink);padding-block:36px 64px}
+.svc:last-child{padding-bottom:0}
+.svc>*{min-width:0}
+.svc-n{font-family:var(--mono);font-size:.82rem;letter-spacing:.06em;color:var(--grey)}
+.svc h3{font-size:1.9rem;font-variation-settings:"wdth" 100;margin-top:10px}
+.svc-lede{margin-top:14px;color:var(--grey);max-width:28em}
+.svc .facts{margin-top:28px}
+.svc .btn{margin-top:28px}
+.svc-fig{margin:0}
+.svc-fig>a,.svc-more a{display:block;background:var(--hero);overflow:hidden}
+.svc-fig>a.sheet{background:#fff;border:1px solid var(--line)}
+.svc-fig img{display:block;width:100%;height:auto;transition:transform .5s ease}
+.svc-fig>a:hover img,.svc-more a:hover img{transform:scale(1.02)}
+.svc-fig figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding-top:12px}
+.svc-fig figcaption b{font-weight:400;font-size:1.05rem}
+.svc-fig figcaption span{font-family:var(--mono);font-size:.82rem;color:var(--grey)}
+.svc-more{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px}
+.svc-more.two{grid-template-columns:repeat(2,1fr)}
+.svc-more a{aspect-ratio:4/3}
+.svc-more img{height:100%;object-fit:contain}
+.svc-more.two img{object-fit:cover}
+.svc-note{margin-top:14px;font-size:.9rem;color:var(--grey)}
+.svc-note a{color:var(--ink)}
+@media (max-width:900px){.svc{grid-template-columns:1fr;gap:28px;padding-block:28px 48px}}
 .sample{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;margin-top:56px;border-top:1px solid var(--ink);padding-top:32px}
 .sample>*{min-width:0}
 .sample h3{font-size:1.7rem;font-variation-settings:"wdth" 100}
@@ -265,8 +289,8 @@ footer details[open] summary{margin-bottom:8px}
   <div class="wrap bar">
     <a href="#top" aria-label="Niveau Zéro, accueil"><svg class="wm" viewBox="0 0 236 34" aria-hidden="true"><use href="#wm"/></svg></a>
     <nav>
-      <a href="#prestations">Prestations</a>
       <a href="#releves">Relevés</a>
+      <a href="#sous-traitance">Sous-traitance</a>
       <a href="#modelisation">3D</a>
       <a href="#estimation">Estimation</a>
       <a href="#apropos">À propos</a>
@@ -448,63 +472,60 @@ footer details[open] summary{margin-bottom:8px}
 
   <section id="prestations">
     <div class="wrap">
-      <div class="sh"><h2>Prestations</h2></div>
-      <div class="offer">
-        <article>
-          <h3>Relevés</h3>
-          <p>Plan de l'état existant d'un logement, d'une maison ou d'un local. Mesuré au laser, livré en DWG et PDF avec les surfaces.</p>
-          <span class="price">dès CHF 250</span>
-        </article>
-        <article>
-          <h3>Sous-traitance</h3>
-          <p>Dessin AutoCAD pour les bureaux d'architecture, dans vos gabarits et sous votre direction.</p>
-          <span class="price">CHF 40 / heure</span>
-        </article>
-        <article>
-          <h3>Modélisation 3D</h3>
-          <p>Votre projet en volume à partir des plans&nbsp;: axonométries, coupes perspectives et vues intérieures.</p>
-          <span class="price">CHF 40 / heure</span>
-        </article>
-      </div>
-    </div>
-  </section>
+      <div class="sh"><h2>Prestations</h2><p>Relever l'existant, dessiner le projet, le montrer en volume. Chaque prestation avec son exemple.</p></div>
 
-  <section id="releves">
-    <div class="wrap">
-      <div class="sh"><h2>Relevés</h2><p>Quelques plans réalisés : mesurés sur place, puis dessinés au centimètre sur AutoCAD. Livrés en DWG et PDF, avec le tableau des surfaces.</p></div>
-      <div class="gal">
-        <figure><a href="a127.webp" target="_blank" rel="noopener"><img src="a127.webp" alt="Plan de relevé : appartement, 127 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>127 m²</span></figcaption></figure>
-        <figure><a href="a177.webp" target="_blank" rel="noopener"><img src="a177.webp" alt="Plan de relevé : appartement, 177,5 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>177,5 m²</span></figcaption></figure>
-        <figure class="wide"><a href="a177c.webp" target="_blank" rel="noopener"><img src="a177c.webp" alt="Plan de relevé : coupe du même appartement, 17,45 m" loading="lazy" decoding="async"></a><figcaption><b>Coupe du même appartement</b><span>17,45 m</span></figcaption></figure>
-        <figure><a href="a135.webp" target="_blank" rel="noopener"><img src="a135.webp" alt="Plan de relevé : appartement, 135 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>135 m²</span></figcaption></figure>
-        <figure><a href="a61.webp" target="_blank" rel="noopener"><img src="a61.webp" alt="Plan de relevé : appartement, 61,5 m²" loading="lazy" decoding="async"></a><figcaption><b>Appartement</b><span>61,5 m²</span></figcaption></figure>
-        <figure><a href="dupA.webp" target="_blank" rel="noopener"><img src="dupA.webp" alt="Plan de relevé : duplex · niveau inférieur, 2 niveaux" loading="lazy" decoding="async"></a><figcaption><b>Duplex · niveau inférieur</b><span>2 niveaux</span></figcaption></figure>
-        <figure><a href="dupB.webp" target="_blank" rel="noopener"><img src="dupB.webp" alt="Plan de relevé : duplex · niveau supérieur, 2 niveaux" loading="lazy" decoding="async"></a><figcaption><b>Duplex · niveau supérieur</b><span>2 niveaux</span></figcaption></figure>
-        <figure><a href="cab.webp" target="_blank" rel="noopener"><img src="cab.webp" alt="Plan de relevé : cabinet médical, 96 m²" loading="lazy" decoding="async"></a><figcaption><b>Cabinet médical</b><span>96 m²</span></figcaption></figure>
-        <figure><a href="imm.webp" target="_blank" rel="noopener"><img src="imm.webp" alt="Plan de relevé : immeuble · structure porteuse, par étage" loading="lazy" decoding="async"></a><figcaption><b>Immeuble · structure porteuse</b><span>par étage</span></figcaption></figure>
-      </div>
-      <p class="gal-note">Plans publiés sans adresse ni nom de client. D'autres exemples sur <a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener">Instagram</a>.</p>
-      <div class="sample" id="exemple">
+      <article class="svc" id="releves">
         <div>
-          <h3>Ce que vous recevez</h3>
-          <p class="sample-lede">Un plan coté au 1:50, les surfaces par pièce et les ouvertures, en DWG et PDF. Voici un exemple complet au format A3.</p>
+          <span class="svc-n">01</span>
+          <h3>Relevés</h3>
+          <p class="svc-lede">Plan de l'état existant d'un logement, d'une maison ou d'un local, mesuré au laser sur place.</p>
+          <ul class="facts">
+            <li><span class="k">Vous recevez</span><span>Un plan coté au 1:50, les surfaces par pièce et les ouvertures, en DWG et PDF</span></li>
+            <li><span class="k">Tarif</span><span>dès CHF 250, sur devis fixe</span></li>
+          </ul>
           <a class="btn" href="exemple-plan-de-releve.pdf" target="_blank" rel="noopener">Voir l'exemple (PDF)</a>
-          <p class="sample-note">Logement fictif, dessiné pour l'exemple.</p>
         </div>
-        <a class="sample-img" href="exemple-plan-de-releve.pdf" target="_blank" rel="noopener"><img src="exemple-plan.webp" alt="Exemple de plan de relevé au format A3 : appartement de 4½ pièces, coté, avec le tableau des surfaces" width="960" height="679" loading="lazy" decoding="async"></a>
-      </div>
-    </div>
-  </section>
+        <figure class="svc-fig">
+          <a class="sheet" href="exemple-plan-de-releve.pdf" target="_blank" rel="noopener"><img src="exemple-plan.webp" alt="Exemple de plan de relevé au format A3 : appartement de 4½ pièces, coté, avec le tableau des surfaces" width="960" height="679" loading="lazy" decoding="async"></a>
+          <figcaption><b>Exemple de plan livré</b><span>logement fictif</span></figcaption>
+          <div class="svc-more"><a href="a127.webp" target="_blank" rel="noopener"><img src="a127.webp" alt="Plan de relevé : appartement, 127 m²" loading="lazy" decoding="async"></a><a href="dupA.webp" target="_blank" rel="noopener"><img src="dupA.webp" alt="Plan de relevé : duplex, niveau inférieur" loading="lazy" decoding="async"></a><a href="cab.webp" target="_blank" rel="noopener"><img src="cab.webp" alt="Plan de relevé : cabinet médical, 96 m²" loading="lazy" decoding="async"></a><a href="imm.webp" target="_blank" rel="noopener"><img src="imm.webp" alt="Plan de relevé : immeuble, structure porteuse" loading="lazy" decoding="async"></a></div>
+          <p class="svc-note">Quelques relevés réalisés, publiés sans adresse ni nom de client. D'autres sur <a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener">Instagram</a>.</p>
+        </figure>
+      </article>
 
-  <section id="modelisation">
-    <div class="wrap">
-      <div class="sh"><h2>Modélisation 3D</h2><p>Un projet d'aménagement modélisé à partir des plans&nbsp;: un sauna et son vestiaire. Le volume, une coupe perspective et une vue intérieure.</p></div>
-      <div class="gal">
-        <figure class="wide"><a href="3d-volume.webp" target="_blank" rel="noopener"><img src="3d-volume.webp" alt="Modélisation 3D : du plan au volume, un sauna et son vestiaire" width="1440" height="576" loading="lazy" decoding="async"></a><figcaption><b>Du plan au volume</b><span>sauna et vestiaire</span></figcaption></figure>
-        <figure><a href="3d-coupe.webp" target="_blank" rel="noopener"><img src="3d-coupe.webp" alt="Modélisation 3D : coupe perspective du sauna" width="800" height="600" loading="lazy" decoding="async"></a><figcaption><b>Coupe perspective</b><span>sauna</span></figcaption></figure>
-        <figure><a href="3d-interieur.webp" target="_blank" rel="noopener"><img src="3d-interieur.webp" alt="Modélisation 3D : vue intérieure du sauna, le poêle et la fenêtre" width="800" height="600" loading="lazy" decoding="async"></a><figcaption><b>Vue intérieure</b><span>poêle et fenêtre</span></figcaption></figure>
-      </div>
-      <p class="gal-note">Projet publié sans adresse ni nom de client. D'autres vues sur <a href="https://www.instagram.com/niveauzero.ch/" target="_blank" rel="noopener">Instagram</a>.</p>
+      <article class="svc" id="sous-traitance">
+        <div>
+          <span class="svc-n">02</span>
+          <h3>Sous-traitance</h3>
+          <p class="svc-lede">Dessin AutoCAD pour les bureaux d'architecture, à partir de vos croquis et sous votre direction.</p>
+          <ul class="facts">
+            <li><span class="k">Vous recevez</span><span>Plans, coupes et détails dans vos gabarits et vos calques, en DWG et PDF</span></li>
+            <li><span class="k">Tarif</span><span>CHF 40 / heure</span></li>
+          </ul>
+        </div>
+        <figure class="svc-fig">
+          <a href="dessin-projet.webp" target="_blank" rel="noopener"><img src="dessin-projet.webp" alt="Exemple de dessin AutoCAD : plan et deux coupes d'un sauna et de son vestiaire, avec cotes de niveau et légendes" width="1280" height="659" loading="lazy" decoding="async"></a>
+          <figcaption><b>Exemple de dessin</b><span>plan et coupes d'un sauna</span></figcaption>
+        </figure>
+      </article>
+
+      <article class="svc" id="modelisation">
+        <div>
+          <span class="svc-n">03</span>
+          <h3>Modélisation 3D</h3>
+          <p class="svc-lede">Votre projet en volume, modélisé à partir des plans.</p>
+          <ul class="facts">
+            <li><span class="k">Vous recevez</span><span>Axonométries, coupes perspectives et vues intérieures, en images</span></li>
+            <li><span class="k">Tarif</span><span>CHF 40 / heure</span></li>
+          </ul>
+        </div>
+        <figure class="svc-fig">
+          <a href="3d-volume.webp" target="_blank" rel="noopener"><img src="3d-volume.webp" alt="Modélisation 3D : du plan au volume, un sauna et son vestiaire" width="1440" height="576" loading="lazy" decoding="async"></a>
+          <figcaption><b>Le même projet, en volume</b><span>sauna et vestiaire</span></figcaption>
+          <div class="svc-more two"><a href="3d-coupe.webp" target="_blank" rel="noopener"><img src="3d-coupe.webp" alt="Modélisation 3D : coupe perspective du sauna" loading="lazy" decoding="async"></a><a href="3d-interieur.webp" target="_blank" rel="noopener"><img src="3d-interieur.webp" alt="Modélisation 3D : vue intérieure du sauna, le poêle et la fenêtre" loading="lazy" decoding="async"></a></div>
+          <p class="svc-note">Projet publié sans adresse ni nom de client.</p>
+        </figure>
+      </article>
     </div>
   </section>
 
